@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="WEB_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/backend-symfony/src" isTestSource="false" packagePrefix="App\" />
+      <sourceFolder url="file://$MODULE_DIR$/backend-symfony/tests" isTestSource="true" packagePrefix="App\Tests\" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/collections" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/dbal" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/deprecations" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/doctrine-bundle" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/doctrine-migrations-bundle" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/event-manager" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/inflector" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/instantiator" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/lexer" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/migrations" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/orm" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/persistence" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/doctrine/sql-formatter" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/nelmio/cors-bundle" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/nikic/php-parser" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/psr/cache" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/psr/container" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/psr/event-dispatcher" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/psr/log" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/cache" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/cache-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/config" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/console" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/dependency-injection" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/deprecation-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/doctrine-bridge" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/dotenv" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/error-handler" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/event-dispatcher" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/event-dispatcher-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/filesystem" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/finder" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/flex" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/framework-bundle" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/http-foundation" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/http-kernel" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/maker-bundle" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/polyfill-intl-grapheme" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/polyfill-intl-normalizer" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/polyfill-mbstring" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/polyfill-php84" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/polyfill-php85" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/process" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/routing" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/runtime" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/service-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/stopwatch" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/string" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/var-dumper" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/var-exporter" />
+      <excludeFolder url="file://$MODULE_DIR$/backend-symfony/vendor/symfony/yaml" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/doctrine/inflector" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/nikic/php-parser" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/psr/cache" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/psr/container" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/psr/event-dispatcher" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/psr/log" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/cache" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/cache-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/config" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/console" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/dependency-injection" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/deprecation-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/error-handler" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/event-dispatcher" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/event-dispatcher-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/filesystem" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/finder" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/framework-bundle" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/http-foundation" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/http-kernel" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/maker-bundle" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/polyfill-ctype" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/polyfill-intl-grapheme" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/polyfill-intl-normalizer" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/polyfill-mbstring" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/polyfill-php85" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/process" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/routing" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/service-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/string" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/var-dumper" />
+      <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/var-exporter" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
