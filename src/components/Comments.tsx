@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import type { Comment } from '../data/blogPosts';
 
-const API_URL = 'http://127.0.0.1:8000/api/comments'; // Remplace par l'URL de ton serveur Symfony
+const API_URL = `${import.meta.env.VITE_API_URL}/api/comments`; // Remplace par l'URL de ton serveur Symfony
 
 export default function Comments() {
   const [comments, setComments] = useState<Comment[]>([]);

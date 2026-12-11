@@ -23,7 +23,7 @@ const initialForm: FormData = {
   message: '',
 };
 
-const API_URL = 'http://localhost:8000/api/contact';
+const API_URL = `${import.meta.env.VITE_API_URL}/api/contact`;
 
 export default function ContactPage() {
   const [form, setForm] = useState<FormData>(initialForm);

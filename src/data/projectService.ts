@@ -1,7 +1,7 @@
-import { Project } from './types';
+import type { Project } from './projects';
 
 // Adaptez le port (ex: 8000) selon votre backend
-const API_URL = 'http://localhost:8000/api/projects';
+const API_URL = `${import.meta.env.VITE_API_URL}/api/projects`;
 
 // 1. LIRE (Récupérer tous les projets depuis la BDD)
 export const getProjects = async (): Promise<Project[]> => {
