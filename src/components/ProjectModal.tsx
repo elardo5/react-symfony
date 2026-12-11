@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { X } from 'lucide-react';
-import { Project } from '../types';
+import type { Project } from '../data/projects';
 
 interface ProjectModalProps {
     isOpen: boolean;

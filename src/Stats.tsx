@@ -1,6 +1,6 @@
-import { stats } from '../data/stats';
-import Reveal from './Reveal';
-import StatItem from './StatItem';
+import { stats } from './data/stats';
+import Reveal from './components/Reveal';
+import StatItem from './components/StatItem';
 
 export default function Stats() {
   return (

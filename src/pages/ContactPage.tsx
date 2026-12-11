@@ -248,7 +248,7 @@ export default function ContactPage() {
                       <img src={selectedProject.image} alt={selectedProject.title} />
                       <div className="contact-form__model-info">
                         <strong>{selectedProject.title}</strong>
-                        <span conclassName="contact-form__model-type">{selectedProject.type}</span>
+                        <span className="contact-form__model-type">{selectedProject.type}</span>
                         <div className="contact-form__model-details">
                           {selectedProject.surface && <span>{selectedProject.surface}</span>}
                           {selectedProject.location && <span>{selectedProject.location}</span>}

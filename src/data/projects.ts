@@ -1,5 +1,8 @@
 
 export interface Project {
+  technologies?: string[];
+  githubUrl?: string;
+  demoUrl?: string;
   id: string;
   title: string;
   type: string;

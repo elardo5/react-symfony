@@ -106,7 +106,7 @@ export default function ArticlePage() {
       {/* Comments Section */}
       <section className="article-comments-section">
         <div className="container article-container">
-          <Comments comments={post.comments} />
+          <Comments />
         </div>
       </section>
 
